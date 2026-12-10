@@ -8,7 +8,20 @@ export default function RootLayout() {
                 name="album/[id]"
                 options={{
                     headerShown: true,
-                    title: 'Detalle del Álbum',
+                    title: '',
+                    headerTransparent: true,
+                    headerShadowVisible: false,
+                    headerBackButtonDisplayMode: 'minimal',
+                    headerStyle: { backgroundColor: 'transparent' },
+                    headerTintColor: '#fff',
+                }}
+            />
+            <Stack.Screen
+                name="album/editar/[id]"
+                options={{
+                    headerShown: true,
+                    title: 'Editar álbum',
+                    headerBackButtonDisplayMode: 'minimal',
                     headerStyle: { backgroundColor: '#121212' },
                     headerTintColor: '#fff',
                 }}
