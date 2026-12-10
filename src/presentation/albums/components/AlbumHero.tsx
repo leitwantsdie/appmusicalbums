@@ -70,13 +70,13 @@ const styles = StyleSheet.create({
     container: {
         height: 420,
         marginHorizontal: -20,
-        marginBottom: 74,
+        marginBottom: 134,
     },
     artwork: { position: 'absolute', top: 0, right: 0, bottom: 0, left: 0, overflow: 'hidden' },
     cover: { position: 'absolute', top: 0, right: 0, bottom: 0, left: 0 },
     placeholder: { backgroundColor: COLORS.surfaceMuted, justifyContent: 'center', alignItems: 'center' },
     gradient: { position: 'absolute', top: 0, right: 0, bottom: 0, left: 0 },
-    details: { position: 'absolute', left: 20, right: 20, bottom: -50, zIndex: 1 },
+    details: { position: 'absolute', left: 20, right: 20, bottom: -130, zIndex: 1 },
     title: { color: COLORS.text, fontSize: 28, fontWeight: 'bold' },
     artist: { color: COLORS.textSecondary, fontSize: 16, marginTop: 4 },
     rating: {
