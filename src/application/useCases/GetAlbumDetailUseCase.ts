@@ -31,7 +31,7 @@ export class GetAlbumDetailUseCase {
                     (
                         comentarios.reduce((acc, item) => acc + item.calificacion, 0) /
                         comentarios.length
-                    ).toFixed(1)
+                    ).toFixed(2)
                 )
                 : 0;
 
